@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sonujha12345.github.io/Portfolio_sonu/sitemap.xml
